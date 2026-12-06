@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.6.0](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.5.2...v2.6.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** run a mock exam against the real exam's time limit ([be69f36](https://github.com/ullbergm/nc-pesticide-trainer/commit/be69f364cc0d12a74718c435f906c50608b7c5f9))
+* **engine:** warn when a numeric answer stands out from its distractors ([be69f36](https://github.com/ullbergm/nc-pesticide-trainer/commit/be69f364cc0d12a74718c435f906c50608b7c5f9))
+
+
+### Bug Fixes
+
+* **engine:** stop auto-merge lapsing on Dependabot bumps that edit a workflow ([be69f36](https://github.com/ullbergm/nc-pesticide-trainer/commit/be69f364cc0d12a74718c435f906c50608b7c5f9))
+* sync trainer-engine v2.4.0 ([be69f36](https://github.com/ullbergm/nc-pesticide-trainer/commit/be69f364cc0d12a74718c435f906c50608b7c5f9))
+
 ## [2.5.2](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.5.1...v2.5.2) (2026-12-06)
 
 
