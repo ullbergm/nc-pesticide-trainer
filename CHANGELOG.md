@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.7.1](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.7.0...v2.7.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **engine:** open the About page when the app loads straight at it ([f3bf7b0](https://github.com/ullbergm/nc-pesticide-trainer/commit/f3bf7b0640b8be0d1274e87968995447d3c6b42a))
+* sync trainer-engine v2.5.1 ([f3bf7b0](https://github.com/ullbergm/nc-pesticide-trainer/commit/f3bf7b0640b8be0d1274e87968995447d3c6b42a))
+
 ## [2.7.0](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.6.0...v2.7.0) (2026-12-06)
 
 
