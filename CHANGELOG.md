@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.2](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.5.1...v2.5.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* restate two sets of numeric distractors at the answer's precision ([6716e64](https://github.com/ullbergm/nc-pesticide-trainer/commit/6716e64598a80214337710fc64903c310c1f08f6))
+
 ## [2.5.1](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.5.0...v2.5.1) (2026-09-27)
 
 
