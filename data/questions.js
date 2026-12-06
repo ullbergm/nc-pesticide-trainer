@@ -2541,9 +2541,9 @@ const QUESTION_BANK = [
   "question": "During a spraying operation, studies show up to what percentage of total body exposure to pesticides occurs through skin contact?",
   "choices": [
    "97%",
-   "75%",
-   "50%",
-   "25%"
+   "83%",
+   "71%",
+   "58%"
   ],
   "answer": 0,
   "explanation": "In most cases the skin is the main route of pesticide entry, and some studies show that up to 97% of all body exposure during a spraying operation is by skin contact. Dermal exposure can come from airborne dust, splashes, spills, spray mist, or contact with residues on treated surfaces and contaminated equipment.",
@@ -4535,10 +4535,10 @@ const QUESTION_BANK = [
   "sectionName": "Transportation, Storage, and Security",
   "question": "A vehicle must display placards when it transports pesticides in containers larger than what size?",
   "choices": [
-   "55 gallons",
-   "100 gallons",
+   "66 gallons",
+   "92 gallons",
    "119 gallons",
-   "250 gallons"
+   "264 gallons"
   ],
   "answer": 2,
   "explanation": "Placards are required when transporting pesticides in containers larger than 119 gallons or in quantities greater than 1,000 pounds; they are also required for pesticides bearing a DOT poison label.",
