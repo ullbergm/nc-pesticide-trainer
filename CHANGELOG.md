@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.7.0](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.6.0...v2.7.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** bottom tab bar on phones and wider panel layouts on desktop ([c40ebd9](https://github.com/ullbergm/nc-pesticide-trainer/commit/c40ebd989c630f478e775901d3f9ce7750f52f3f))
+
+
+### Bug Fixes
+
+* sync trainer-engine v2.5.0 ([c40ebd9](https://github.com/ullbergm/nc-pesticide-trainer/commit/c40ebd989c630f478e775901d3f9ce7750f52f3f))
+
 ## [2.6.0](https://github.com/ullbergm/nc-pesticide-trainer/compare/v2.5.2...v2.6.0) (2026-12-06)
 
 
